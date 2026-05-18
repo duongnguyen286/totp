@@ -29,7 +29,7 @@ function parseURLSearch(search) {
 const app = Vue.createApp({
   data() {
     return {
-      secret_key: 'H5WN6NW6HGSCXLQQ6IFJLNPP3EQNBQH6',
+      secret_key: 'RVENLDSQ7KCQTQXETTYBSB6CIQDF4ZIU',
       digits: 6,
       period: 30,
       algorithm: 'SHA1',
